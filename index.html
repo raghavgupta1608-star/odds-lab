@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Odds Lab - Play blackjack</title>
+    <meta name="description" content="A blackjack table that shows your exact bust chance and win chance on every decision, counted from the cards still in the deck." />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="wrap">
+        <nav class="topnav" aria-label="Site pages">
+            <a href="index.html" class="current" aria-current="page">Play blackjack</a>
+            <a href="articles.html">All articles</a>
+        </nav>
+
+        <h1>Play blackjack</h1>
+        <p class="fact">Play money, live odds</p>
+        <p class="intro">A single fresh deck every hand, dealer stands on all 17s, blackjack pays 3 to 2. The odds under the table are exact, counted from the cards still in the deck, and the explanation sits under each number.</p>
+
+        <h2>The table</h2>
+        <div class="ol-table" id="ol-table"></div>
+
+        <div id="ol-odds-section" hidden>
+            <h2>The odds right now</h2>
+            <div class="ol-odds">
+                <div class="ol-odd">
+                    <div class="ol-odd-num" id="ol-bust-num"></div>
+                    <div class="ol-odd-name">chance you bust if you hit</div>
+                    <div class="ol-odd-how" id="ol-bust-how"></div>
+                </div>
+                <div class="ol-odd">
+                    <div class="ol-odd-num" id="ol-win-num"></div>
+                    <div class="ol-odd-name">chance you win if you stand</div>
+                    <div class="ol-odd-how" id="ol-win-how"></div>
+                </div>
+            </div>
+        </div>
+
+        <h2>So what</h2>
+        <div class="callout">
+            <p class="callout-title">Why the odds are exact</p>
+            <p>This is not a simulation or an estimate. Every card you can see is out of the deck, and the numbers count what the remaining cards can actually do, the same counting the articles walk through. Play money only; no real bets here.</p>
+        </div>
+
+        <footer>
+            Odds computed from a standard 52-card deck and two fair dice; blackjack dealer figures from the Wizard of Odds dealer tables (US rules). Illustrations are generated artwork, not photos of a real table. More daily odds on X at <a href="https://x.com/OddsLabDaily" target="_blank" rel="noreferrer">@OddsLabDaily</a>.
+        </footer>
+    </div>
+    <script src="blackjack.js"></script>
+</body>
+</html>

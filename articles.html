@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Odds Lab - The math behind the hands</title>
+    <meta name="description" content="Short, honest write-ups of the odds behind the hands people argue about. Every number is shown, and every step is small enough to check on a napkin." />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="wrap">
+        <nav class="topnav" aria-label="Site pages">
+            <a href="index.html">Play blackjack</a>
+            <a href="articles.html" class="current" aria-current="page">All articles</a>
+        </nav>
+
+        <h1>Odds Lab</h1>
+        <p class="fact">5 articles</p>
+        <p class="intro">Short, honest write-ups of the odds behind the hands people argue about. Every number is shown, and every step is small enough to check on a napkin.</p>
+
+        <p><img class="photo" src="hero.png" alt="A green card table with a fan of cards, two dice and a stack of chips" /></p>
+        <p class="caption">Illustration.</p>
+
+        <h2>The articles</h2>
+        <nav class="ol-index" aria-label="Articles">
+            <a class="ol-item" href="#pocket-aces">
+                <span class="ol-num">1</span>
+                <span class="ol-text">
+                    <span class="ol-name">Pocket aces</span>
+                    <span class="ol-game">Poker · Dealt once every 221 hands</span>
+                    <span class="ol-teaser">The best starting hand in poker still loses about one time in six.</span>
+                </span>
+            </a>
+            <a class="ol-item" href="#flopping-a-pair">
+                <span class="ol-num">2</span>
+                <span class="ol-text">
+                    <span class="ol-name">Flopping a pair</span>
+                    <span class="ol-game">Poker · 32.4% of flops</span>
+                    <span class="ol-teaser">Two unpaired cards connect with the flop about one time in three.</span>
+                </span>
+            </a>
+            <a class="ol-item" href="#the-flush-draw">
+                <span class="ol-num">3</span>
+                <span class="ol-text">
+                    <span class="ol-name">The flush draw</span>
+                    <span class="ol-game">Poker · 35% by the river</span>
+                    <span class="ol-teaser">Four cards to a flush after the flop gets there about one time in three.</span>
+                </span>
+            </a>
+            <a class="ol-item" href="#sixteen-vs-ten">
+                <span class="ol-num">4</span>
+                <span class="ol-text">
+                    <span class="ol-name">16 against a 10</span>
+                    <span class="ol-game">Blackjack · You bust 61.5% of hits</span>
+                    <span class="ol-teaser">The worst spot in blackjack, and why hitting it anyway is right.</span>
+                </span>
+            </a>
+            <a class="ol-item" href="#the-pass-line">
+                <span class="ol-num">5</span>
+                <span class="ol-text">
+                    <span class="ol-name">The pass line</span>
+                    <span class="ol-game">Craps · Wins 49.29% of the time</span>
+                    <span class="ol-teaser">The fairest bet on the casino floor, and the house still keeps 1.41%.</span>
+                </span>
+            </a>
+        </nav>
+
+        <h2 id="pocket-aces">1. Pocket aces</h2>
+        <p class="fact">Dealt once every 221 hands</p>
+        <p>Pocket aces are the best two cards you can be dealt in Texas hold'em. Here is how rarely they show up, and how often they actually win when they do.</p>
+        <p><img class="photo" src="aces.png" alt="Two ace cards, one spade and one heart, on a green felt table" /></p>
+        <p class="caption">Illustration.</p>
+        <h2>The math</h2>
+        <ol class="math">
+            <li>There are 1,326 possible two-card starting hands: 52 choices for the first card, 51 for the second, divided by 2 because the order doesn't matter. 52 x 51 / 2 = 1,326.</li>
+            <li>Only 6 of those hands are two aces: with 4 aces in the deck, there are 4 x 3 / 2 = 6 ways to pick a pair of them.</li>
+            <li>6 out of 1,326 is 0.45%, or about 1 in 221. At a live table dealing 30 hands an hour, that's pocket aces once every seven hours or so.</li>
+            <li>When the money goes in before the flop against one random hand, aces win about 85% of the time. Against two random hands it drops to about 73%, and against three, about 64%.</li>
+        </ol>
+        <div class="callout">
+            <p class="callout-title">Why it matters</p>
+            <p>Even the best hand in poker loses about once in six heads-up. When your aces get cracked, that isn't a curse. It's the other 49 cards collecting their share.</p>
+        </div>
+
+        <h2 id="flopping-a-pair">2. Flopping a pair</h2>
+        <p class="fact">32.4% of flops</p>
+        <p>You look down at two unpaired cards, like king-jack, and the dealer spreads the flop. How often does at least one of your cards pair up?</p>
+        <p><img class="photo" src="pair.png" alt="Two hole cards and three community cards on green felt, with matching pips" /></p>
+        <p class="caption">Illustration.</p>
+        <h2>The math</h2>
+        <ol class="math">
+            <li>You've seen your 2 cards, so the flop is 3 cards drawn from the 50 you haven't seen. That gives 50 x 49 x 48 / 6 = 19,600 possible flops.</li>
+            <li>6 cards left in the deck match your two ranks (3 of each). The other 44 cards miss you completely.</li>
+            <li>Flops that miss you entirely: 44 x 43 x 42 / 6 = 13,244 out of 19,600, or 67.6%.</li>
+            <li>So the flop pairs at least one of your cards 100 - 67.6 = 32.4% of the time. About one flop in three.</li>
+        </ol>
+        <div class="callout">
+            <p class="callout-title">Why it matters</p>
+            <p>Two unpaired cards miss the flop twice as often as they hit it. That's why "I had two overs" is a reason to fold far more often than a reason to stay.</p>
+        </div>
+
+        <h2 id="the-flush-draw">3. The flush draw</h2>
+        <p class="fact">35% by the river</p>
+        <p>The flop gives you four cards of one suit and you need one more. Here is the real chance it comes.</p>
+        <p><img class="photo" src="flush.png" alt="Four cards of one suit in a row on green felt, with a space for a fifth" /></p>
+        <p class="caption">Illustration.</p>
+        <h2>The math</h2>
+        <ol class="math">
+            <li>There are 13 cards in a suit. You can see 4 of them, so 9 flush cards remain among the 47 cards you haven't seen. Those 9 are your outs.</li>
+            <li>The turn card alone makes your flush 9 out of 47 times: 19.1%.</li>
+            <li>Missing both times means missing the turn and then the river: 38/47 x 37/46 = 65.0%.</li>
+            <li>So the flush arrives by the river 100 - 65.0 = 35.0% of the time, a bit better than 1 in 3. The table shortcut: 9 outs x 2 cards to come x 2 = about 36%. Close enough.</li>
+        </ol>
+        <div class="callout">
+            <p class="callout-title">Why it matters</p>
+            <p>A flush draw is a strong draw, not a made hand. Two times out of three, the river brings something else.</p>
+        </div>
+
+        <h2 id="sixteen-vs-ten">4. 16 against a 10</h2>
+        <p class="fact">You bust 61.5% of hits</p>
+        <p>You're holding 16 and the dealer shows a 10. Every option feels bad, because every option is bad. Here is how bad, exactly.</p>
+        <p><img class="photo" src="blackjack.png" alt="A blackjack hand of 16 facing a dealer card showing 10 on green felt" /></p>
+        <p class="caption">Illustration.</p>
+        <h2>The math</h2>
+        <ol class="math">
+            <li>If you hit, 8 of the 13 possible ranks (6 through king) put you over 21. You bust 8 out of 13 times: 61.5%.</li>
+            <li>If you stand, you only win when the dealer busts. With a 10 showing, the dealer busts about 23% of the time, roughly once in four (Wizard of Odds dealer tables, US rules).</li>
+            <li>Standing wins about 23% of the time. Hitting wins a little more often, because the 5 safe ranks (ace through 5) give you a real chance to outdraw the dealer.</li>
+            <li>Basic strategy says hit. Not because hitting is good, but because it loses less.</li>
+        </ol>
+        <div class="callout">
+            <p class="callout-title">Why it matters</p>
+            <p>16 against a 10 is a damage-limitation hand. You're not choosing between winning and losing. You're choosing between losing a little and losing a lot.</p>
+        </div>
+
+        <h2 id="the-pass-line">5. The pass line</h2>
+        <p class="fact">Wins 49.29% of the time</p>
+        <p>The pass line in craps is as close to a coin flip as a casino ever offers. The gap between it and a real coin flip is exactly where the house lives.</p>
+        <p><img class="photo" src="craps.png" alt="Two dice showing four and three on green felt" /></p>
+        <p class="caption">Illustration.</p>
+        <h2>The math</h2>
+        <ol class="math">
+            <li>On the first roll you win with a 7 or 11. Of the 36 ways two dice can land, 6 make a 7 and 2 make an 11: 8 winning ways.</li>
+            <li>You lose on the spot with a 2, 3, or 12: 1 + 2 + 1 = 4 losing ways.</li>
+            <li>The other 24 rolls set a point, and now you're rolling that number again before a 7 shows up. Some points are easy, some are hard, and each has its own little fraction.</li>
+            <li>Add every path together and the bet wins 244 times out of 495: 49.29%. The house edge is the missing sliver, 7 out of 495, about 1.41 cents per dollar.</li>
+        </ol>
+        <div class="callout">
+            <p class="callout-title">Why it matters</p>
+            <p>49.29% is the friendliest number in the building, and it still isn't 50. Even the fairest bet in the casino isn't fair.</p>
+        </div>
+
+        <p style="margin-top: 40px;"><a class="btn btn-secondary" href="index.html">Play blackjack</a></p>
+
+        <footer>
+            Odds computed from a standard 52-card deck and two fair dice; blackjack dealer figures from the Wizard of Odds dealer tables (US rules). Illustrations are generated artwork, not photos of a real table. More daily odds on X at <a href="https://x.com/OddsLabDaily" target="_blank" rel="noreferrer">@OddsLabDaily</a>.
+        </footer>
+    </div>
+</body>
+</html>
