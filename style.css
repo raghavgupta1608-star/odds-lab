@@ -133,3 +133,18 @@ footer a { color: var(--ink-2); }
     .ol-card { width: 60px; height: 84px; }
     .wrap { padding-top: 28px; }
 }
+
+/* Strategy page */
+h3 { font-family: Georgia, 'Times New Roman', serif; font-weight: 500; font-size: 21px; margin: 28px 0 8px; }
+.bs-wrap { overflow-x: auto; margin: 20px 0; }
+table.bs { border-collapse: collapse; width: 100%; font-size: 15px; }
+table.bs caption { text-align: left; font-weight: 600; padding: 0 0 8px; }
+table.bs th, table.bs td { border: 1px solid var(--hairline); text-align: center; padding: 8px 4px; min-width: 34px; }
+table.bs thead th { background: #fff; }
+table.bs tbody th { text-align: left; padding-left: 8px; white-space: nowrap; background: #fff; }
+.bs-key { font-size: 14px; color: var(--ink-2); }
+.bs-key span { display: inline-block; min-width: 24px; text-align: center; font-weight: 700; padding: 1px 6px; border-radius: 4px; }
+.bs-h { background: #f6d9a8; }
+.bs-s { background: #b9ddd2; }
+.bs-d { background: #e8b4a8; }
+table.bs td { font-weight: 700; }
