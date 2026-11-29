@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Odds Lab - Blackjack strategy</title>
+    <meta name="description" content="What to do in every blackjack hand, hit, stand or double, and the odds that make it the right move." />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="wrap">
+        <nav class="topnav" aria-label="Site pages">
+            <a href="index.html">Play blackjack</a>
+            <a href="strategy.html" class="current" aria-current="page">Strategy</a>
+            <a href="articles.html">All articles</a>
+            <a href="about.html">About</a>
+        </nav>
+
+        <h1>Blackjack strategy</h1>
+        <p class="fact">The best move in every hand, and why</p>
+        <p class="intro">Find your hand on the left and the dealer's face-up card across the top. The letter in the box is the move that loses the least (or wins the most) over many hands. It is not a feeling. Each one comes from counting what the next cards can do.</p>
+
+        <h2>The moves</h2>
+        <div class="bs-key"><span class="bs-h">H</span> Hit <span class="bs-s">S</span> Stand <span class="bs-d">D</span> Double down (hit once, double the bet), the table's double button</div>
+        <div class="bs-wrap"><table class="bs"><caption>Hard hands (no ace, or an ace that must count as 1)</caption><thead><tr><th>You</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>A</th></tr></thead><tbody><tr><th>5-8</th><td class="bs-h">H</td><td class="bs-h">H</td><td class="bs-h">H</td><td class="bs-h">H</td><td class="bs-h">H</td><td class="bs-h">H</td><td class="bs-h">H</td><td class="bs-h">H</td><td class="bs-h">H</td><td class="bs-h">H</td></tr><tr><th>9</th><td class="bs-h">H</td><td class="bs-d">D</td><td class="bs-d">D</td><td class="bs-d">D</td><td class="bs-d">D</td><td class="bs-h">H</td><td class="bs-h">H</td><td class="bs-h">H</td><td class="bs-h">H</td><td class="bs-h">H</td></tr><tr><th>10</th><td class="bs-d">D</td><td class="bs-d">D</td><td class="bs-d">D</td><td class="bs-d">D</td><td class="bs-d">D</td><td class="bs-d">D</td><td class="bs-d">D</td><td class="bs-d">D</td><td class="bs-h">H</td><td class="bs-h">H</td></tr><tr><th>11</th><td class="bs-d">D</td><td class="bs-d">D</td><td class="bs-d">D</td><td class="bs-d">D</td><td class="bs-d">D</td><td class="bs-d">D</td><td class="bs-d">D</td><td class="bs-d">D</td><td class="bs-d">D</td><td class="bs-h">H</td></tr><tr><th>12</th><td class="bs-h">H</td><td class="bs-h">H</td><td class="bs-s">S</td><td class="bs-s">S</td><td class="bs-s">S</td><td class="bs-h">H</td><td class="bs-h">H</td><td class="bs-h">H</td><td class="bs-h">H</td><td class="bs-h">H</td></tr><tr><th>13-16</th><td class="bs-s">S</td><td class="bs-s">S</td><td class="bs-s">S</td><td class="bs-s">S</td><td class="bs-s">S</td><td class="bs-h">H</td><td class="bs-h">H</td><td class="bs-h">H</td><td class="bs-h">H</td><td class="bs-h">H</td></tr><tr><th>17-20</th><td class="bs-s">S</td><td class="bs-s">S</td><td class="bs-s">S</td><td class="bs-s">S</td><td class="bs-s">S</td><td class="bs-s">S</td><td class="bs-s">S</td><td class="bs-s">S</td><td class="bs-s">S</td><td class="bs-s">S</td></tr></tbody></table></div>
+        <div class="bs-wrap"><table class="bs"><caption>Soft hands (an ace counting as 11)</caption><thead><tr><th>You</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>A</th></tr></thead><tbody><tr><th>Soft 13</th><td class="bs-h">H</td><td class="bs-h">H</td><td class="bs-h">H</td><td class="bs-h">H</td><td class="bs-d">D</td><td class="bs-h">H</td><td class="bs-h">H</td><td class="bs-h">H</td><td class="bs-h">H</td><td class="bs-h">H</td></tr><tr><th>Soft 14</th><td class="bs-h">H</td><td class="bs-h">H</td><td class="bs-h">H</td><td class="bs-d">D</td><td class="bs-d">D</td><td class="bs-h">H</td><td class="bs-h">H</td><td class="bs-h">H</td><td class="bs-h">H</td><td class="bs-h">H</td></tr><tr><th>Soft 15</th><td class="bs-h">H</td><td class="bs-h">H</td><td class="bs-h">H</td><td class="bs-d">D</td><td class="bs-d">D</td><td class="bs-h">H</td><td class="bs-h">H</td><td class="bs-h">H</td><td class="bs-h">H</td><td class="bs-h">H</td></tr><tr><th>Soft 16</th><td class="bs-h">H</td><td class="bs-h">H</td><td class="bs-d">D</td><td class="bs-d">D</td><td class="bs-d">D</td><td class="bs-h">H</td><td class="bs-h">H</td><td class="bs-h">H</td><td class="bs-h">H</td><td class="bs-h">H</td></tr><tr><th>Soft 17</th><td class="bs-h">H</td><td class="bs-d">D</td><td class="bs-d">D</td><td class="bs-d">D</td><td class="bs-d">D</td><td class="bs-h">H</td><td class="bs-h">H</td><td class="bs-h">H</td><td class="bs-h">H</td><td class="bs-h">H</td></tr><tr><th>Soft 18</th><td class="bs-s">S</td><td class="bs-d">D</td><td class="bs-d">D</td><td class="bs-d">D</td><td class="bs-d">D</td><td class="bs-s">S</td><td class="bs-s">S</td><td class="bs-h">H</td><td class="bs-h">H</td><td class="bs-h">H</td></tr><tr><th>Soft 19-20</th><td class="bs-s">S</td><td class="bs-s">S</td><td class="bs-s">S</td><td class="bs-s">S</td><td class="bs-s">S</td><td class="bs-s">S</td><td class="bs-s">S</td><td class="bs-s">S</td><td class="bs-s">S</td><td class="bs-s">S</td></tr></tbody></table></div>
+        <p class="caption">Rules match the table on the home page: dealer stands on all 17s, blackjack pays 3 to 2, double on any first two cards. This table has no splitting, so a pair is played by its total. If you play a real game that allows splits, always split aces and 8s and never split 5s or 10s.</p>
+
+        <h2>Why it works: the dealer's weak and strong cards</h2>
+        <p>The dealer has to keep drawing until 17. So the dealer's face-up card tells you how often the dealer busts, and that decides almost everything.</p>
+        <ul class="math">
+            <li><b>Dealer shows 2 to 6: the dealer busts 35% to 42% of the time</b> (35% on a 2, 37% on a 3, 39% on a 4, 42% on a 5 and 6). These are the dealer's weak cards. You want to give the dealer every chance to bust, so you stand on 12 against a 4, 5 or 6, and on 13 to 16 against any of 2 to 6, and let it happen.</li>
+            <li><b>Dealer shows 7 to ace: the dealer busts only 17% to 26% of the time</b> (26% on a 7, 23% on a 10, 17% on an ace). The dealer will usually end up with a made hand of 17 to 21, so a stiff hand (12 to 16) is likely a loser if you stand. You have to hit and take your chances.</li>
+        </ul>
+
+        <h2>The situations people ask about</h2>
+
+        <h3>16 against a 10: hit</h3>
+        <p>Hitting 16 busts 61.5% of the time. Either way you lose about 54 cents of every dollar bet. Hitting is the smaller loss by less than a tenth of a cent, because the dealer makes 17 or better 77.0% of the time and you cannot win by waiting.</p>
+
+        <h3>12 against a 4, 5 or 6: stand</h3>
+        <p>Hitting 12 busts only 30.8% of the time, but standing is better here because the dealer busts 39% to 42% of the time on these cards. You would be giving up a likely dealer bust to improve a hand that is probably still weak. Against a 2 or 3, the dealer busts less (35% and 37%), so hitting 12 comes out slightly better.</p>
+
+        <h3>11: double (except against an ace)</h3>
+        <p>Any ten-value card (4 in 13) makes 21. With 11 against a 6, doubling is worth +0.67 of your original bet on average, against +0.33 for a plain hit. Nothing else in the game is that good for you, so you put more money out.</p>
+
+        <h3>10: double against 2 to 9</h3>
+        <p>You make 20 or 21 about 5 times in 13 (a ten-value card or an ace). Against a 10 or ace the dealer is too strong to risk a double, so you just hit.</p>
+
+        <h3>Hard 17 or more: always stand</h3>
+        <p>On 17 you bust 69.2% of the time if you hit, and the best you can improve to is 21. Hard 17 against a 10 loses 42 cents per dollar when you stand and 58 cents when you hit. Standing is better every time.</p>
+
+        <h3>Soft hands: you cannot bust with one card</h3>
+        <p>A soft hand has an ace worth 11, so one more card can never bust it. That is why you can hit soft 17 or less freely, and double it when the dealer is weak (the chart shows exactly when). Soft 18 is the odd one: stand against a 2, 7 or 8, double against 3 to 6, and hit against 9, 10 and ace, because 18 is not enough to beat the dealer's likely 19 or 20. Soft 19 and 20 are strong enough to always stand on.</p>
+
+        <h3>Never take insurance</h3>
+        <p>Insurance pays 2 to 1 and wins when the dealer's hole card is a ten-value card, which is 4 in 13, or 30.8%. You need 1 in 3 (33.3%) to break even. At 30.8% you lose money on it every time, so skip it.</p>
+
+        <h2>So what</h2>
+        <div class="callout">
+            <p class="callout-title">Perfect play still does not beat the house</p>
+            <p>Following this table gets the house edge down to roughly half of one percent, about the best blackjack can offer. It does not make the game profitable. It makes the cost of playing as small as it can be. Try it on the play-money table and watch the odds panel agree with the chart.</p>
+        </div>
+
+        <p style="margin-top: 40px;"><a class="btn btn-secondary" href="index.html">Play blackjack</a></p>
+
+        <footer>
+            Every number on this page is calculated, not estimated: they count what the unseen cards can do, assuming cards drawn from a very large deck (the single-deck game on the home page is close to these figures, but the odds panel under that table is the exact one for your cards). The chart matches the stand-on-soft-17 basic strategy published by the Wizard of Odds. Play money only.
+        </footer>
+    </div>
+</body>
+</html>
