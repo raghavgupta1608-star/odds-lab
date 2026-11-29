@@ -5,7 +5,31 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Odds Lab - Blackjack strategy</title>
     <meta name="description" content="What to do in every blackjack hand, hit, stand or double, and the odds that make it the right move." />
-    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="style.css?v=2" />
+<style>
+/* Strategy page */
+h3 { font-family: Georgia, 'Times New Roman', serif; font-weight: 500; font-size: 21px; margin: 28px 0 8px; }
+.bs-wrap { overflow-x: auto; margin: 20px 0; }
+table.bs { border-collapse: collapse; width: 100%; font-size: 15px; table-layout: fixed; }
+table.bs thead th:first-child, table.bs tbody th { width: 90px; }
+table.bs caption { text-align: left; font-weight: 600; padding: 0 0 8px; }
+table.bs th, table.bs td { border: 1px solid var(--hairline); text-align: center; padding: 8px 4px; min-width: 34px; }
+table.bs thead th { background: #fff; }
+table.bs tbody th { text-align: left; padding-left: 8px; white-space: nowrap; background: #fff; }
+.bs-key { font-size: 14px; color: var(--ink-2); }
+.bs-key span { display: inline-block; min-width: 24px; text-align: center; font-weight: 700; padding: 1px 6px; border-radius: 4px; }
+.bs-h { background: #f6d9a8; }
+.bs-s { background: #b9ddd2; }
+.bs-d { background: #e8b4a8; }
+table.bs td { font-weight: 700; }
+
+@media (max-width: 520px) {
+    table.bs { font-size: 13px; table-layout: fixed; }
+    table.bs caption { font-size: 14px; }
+    table.bs th, table.bs td { min-width: 0; padding: 8px 0; }
+    table.bs tbody th, table.bs thead th:first-child { width: 22%; padding-left: 4px; white-space: normal; font-size: 12px; }
+}
+</style>
 </head>
 <body>
     <div class="wrap">
