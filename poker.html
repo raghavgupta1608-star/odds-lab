@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Odds Lab - Play poker</title>
+    <meta name="description" content="Heads-up Texas hold'em that shows your chance to win the hand, the win rate you need to stay in, and the best way to play every street." />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="wrap">
+        <nav class="topnav" aria-label="Site pages">
+            <a href="index.html">Play blackjack</a>
+            <a href="poker.html" class="current" aria-current="page">Play poker</a>
+            <a href="strategy.html">Strategy</a>
+            <a href="articles.html">All articles</a>
+            <a href="about.html">About</a>
+        </nav>
+
+        <h1>Play poker</h1>
+        <p class="fact">Play money, live odds</p>
+        <p class="intro">Heads-up Texas hold'em against the computer. Every street costs 25 chips to stay and the computer always stays to the end, so each decision is a clean one: is your chance to win the hand worth the price of staying? The page shows you both numbers, and the best way to play it, before you choose.</p>
+
+        <h2>The table</h2>
+        <div class="ol-table" id="ol-table"></div>
+
+        <div id="ol-odds-section" hidden>
+            <h2>The odds right now</h2>
+            <div class="ol-odds">
+                <div class="ol-odd">
+                    <div class="ol-odd-num" id="ol-win-num"></div>
+                    <div class="ol-odd-name">chance you win the hand</div>
+                    <div class="ol-odd-how" id="ol-win-how"></div>
+                </div>
+                <div class="ol-odd">
+                    <div class="ol-odd-num" id="ol-need-num"></div>
+                    <div class="ol-odd-name">win rate you need to stay</div>
+                    <div class="ol-odd-how" id="ol-need-how"></div>
+                </div>
+            </div>
+            <div class="callout">
+                <p class="callout-title" id="ol-advice-title"></p>
+                <p id="ol-advice-how"></p>
+            </div>
+        </div>
+
+        <h2>So what</h2>
+        <div class="callout">
+            <p class="callout-title">How the odds are counted</p>
+            <p>Before the river, the page deals out the cards you haven't seen 4,000 times and counts how often your two cards beat the computer's, with ties as half a win. On the river nothing is left to come, so all 990 possible computer hands are counted exactly. The win rate you need is the 25-chip stay divided by the pot after you and the computer each put in 25. Play money only; no real bets here.</p>
+        </div>
+
+        <footer>
+            Odds computed from a standard 52-card deck and two fair dice; blackjack dealer figures from the Wizard of Odds dealer tables (US rules). Illustrations are generated artwork, not photos of a real table. More daily odds on X at <a href="https://x.com/OddsLabDaily" target="_blank" rel="noreferrer">@OddsLabDaily</a>.
+        </footer>
+    </div>
+    <script src="poker.js"></script>
+</body>
+</html>
