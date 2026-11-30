@@ -208,14 +208,15 @@
         var mine = evaluate(g.hole.concat(g.board));
         var theirs = evaluate(g.comp.concat(g.board));
         var d = cmp(mine, theirs);
+        function bare(name) { return name.replace(/^an? /, ''); }
         if (d > 0) {
             g.balance += g.pot;
-            g.message = 'Your ' + handName(mine) + ' beats the computer\'s ' + handName(theirs) + '. You win the ' + g.pot + '-chip pot.';
+            g.message = 'Your ' + bare(handName(mine)) + ' beats the computer\'s ' + bare(handName(theirs)) + '. You win the ' + g.pot + '-chip pot.';
         } else if (d === 0) {
             g.balance += g.pot / 2;
             g.message = 'Same hand both ways: ' + handName(mine) + '. The pot is split, ' + g.pot / 2 + ' chips each.';
         } else {
-            g.message = 'The computer\'s ' + handName(theirs) + ' beats your ' + handName(mine) + '. It takes the ' + g.pot + '-chip pot.';
+            g.message = 'The computer\'s ' + bare(handName(theirs)) + ' beats your ' + bare(handName(mine)) + '. It takes the ' + g.pot + '-chip pot.';
         }
         g.phase = 'done';
     }
